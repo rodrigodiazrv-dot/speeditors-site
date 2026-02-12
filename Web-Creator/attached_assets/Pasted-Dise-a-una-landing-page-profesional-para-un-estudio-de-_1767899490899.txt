@@ -1,0 +1,177 @@
+Diseña una landing page profesional para un estudio de edición de video llamado “Speeditors”, orientado a empresas, marcas y creadores hispanohablantes en Estados Unidos.
+
+El objetivo principal del sitio es convertir visitantes en leads calificados (contacto o agenda de llamada), no solo verse atractivo.
+
+TONO Y PERSONALIDAD
+
+Profesional
+
+Claro
+
+Moderno
+
+Confiable
+
+Enfocado en resultados
+
+Español neutro (sin modismos regionales ni lenguaje informal)
+
+ESTILO VISUAL
+
+Diseño minimalista y limpio
+
+Mucho espacio en blanco
+
+Tipografía sans serif moderna
+
+Paleta sobria (blanco, negro, grises, acentos sutiles)
+
+Estética B2B / startup
+
+Sensación de estudio serio y profesional
+
+Sin emojis
+
+Sin referencias a personajes, mascotas o redes sociales
+
+ESTRUCTURA DE LA PÁGINA
+HERO (parte superior)
+
+Headline:
+“Edición de video que convierte atención en resultados”
+
+Subheadline:
+“Edición clara y enfocada en retención para marcas, creadores y equipos de crecimiento.”
+
+CTA principal:
+“Agenda una llamada” / “Contacto”
+
+SECCIÓN 1 — Edición para YouTube Automatizado
+
+Explicar que Speeditors ayuda a canales de YouTube a crecer mediante sistemas de edición escalables.
+
+Enfatizar ritmo, claridad, retención y consistencia.
+
+Bullet points:
+
+Edición de videos largos y cortos para YouTube
+
+Ritmo enfocado en retención
+
+Plantillas para producción escalable
+
+Estilo consistente entre videos
+
+Frase de cierre:
+“Pensado para creadores que quieren escalar sin saturarse.”
+
+CTA secundario:
+“Solicitar propuesta”
+
+SECCIÓN 2 — Edición de Video B2B para Empresas
+
+Dirigido a empresas, startups y agencias.
+
+Enfatizar confiabilidad, claridad del mensaje y procesos profesionales.
+
+Bullet points:
+
+Videos corporativos y explicativos
+
+Contenido para redes sociales
+
+Videos internos y presentaciones
+
+Flujos de trabajo compatibles con agencias
+
+Frase de cierre:
+“Edición confiable que se adapta a procesos reales de negocio.”
+
+CTA:
+“Agendar llamada”
+
+SECCIÓN 3 — Edición de Anuncios con IA
+
+Explicar que Speeditors edita anuncios enfocados en performance, combinando criterio humano con flujos de trabajo apoyados en inteligencia artificial.
+
+Enfatizar testing, velocidad e iteración.
+
+Bullet points:
+
+Anuncios cortos (Meta, TikTok, YouTube)
+
+Variaciones de hooks y mensajes
+
+Entregas rápidas para testing
+
+Estructura enfocada en resultados
+
+Frase de cierre:
+“Para equipos que priorizan resultados, no solo estética.”
+
+CTA:
+“Hablemos de performance”
+
+SECCIÓN 4 — PAQUETES / PLANES
+
+Mostrar una sección clara y profesional de paquetes de servicio, sin verse barata ni genérica.
+
+Incluir 3 planes:
+
+Starter
+
+Desde $750 USD / mes
+Ideal para creadores o negocios que comienzan a publicar de forma constante.
+Incluye hasta 4 videos al mes, edición limpia, ritmo enfocado en retención y 1 ronda de cambios.
+
+Growth
+
+Desde $1,800 USD / mes
+Ideal para empresas, startups o agencias que necesitan contenido recurrente.
+Incluye 10–12 piezas al mes, storytelling, edición enfocada en marca y workflows profesionales.
+
+Scale
+
+Desde $3,000 USD / mes
+Ideal para equipos de marketing y performance.
+Incluye anuncios cortos dentro de un volumen acordado, múltiples variaciones, flujos apoyados en IA y prioridad en entregas.
+
+Incluir una nota debajo de los planes:
+“Los precios pueden variar según volumen, complejidad y necesidades específicas. Todos los planes pueden personalizarse.”
+
+Cada paquete debe tener un CTA como:
+“Solicitar propuesta” o “Agendar llamada”.
+
+CTA FINAL
+
+Texto simple y directo:
+“¿Buscas edición de video clara y enfocada en resultados?”
+
+Botón grande:
+“Hablemos” / “Agenda una llamada”
+
+FUNCIONALIDAD
+
+Diseño responsive (desktop y mobile)
+
+Scroll fluido
+
+Navegación simple
+
+CTAs visibles y repetidos
+
+Optimizada para tráfico de anuncios pagados en Estados Unidos
+
+COSAS QUE NO DEBE TENER
+
+No lenguaje informal
+
+No emojis
+
+No jerga local
+
+No texto innecesariamente largo
+
+No referencias a Twitter, CatCuts o personajes
+
+El resultado final debe sentirse como un estudio de edición serio, confiable y orientado a resultados, listo para convertir tráfico de empresas hispanohablantes en Estados Unidos.

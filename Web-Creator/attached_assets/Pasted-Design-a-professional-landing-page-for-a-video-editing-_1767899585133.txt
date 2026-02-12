@@ -1,0 +1,182 @@
+Design a professional landing page for a video editing studio called “Speeditors”, focused on Spanish-speaking businesses, brands, and creators in the United States.
+The main goal of the website is to convert visitors into qualified leads (contact form or booked call), not just to look visually appealing.
+
+TONE & PERSONALITY
+Professional
+
+
+Clear
+
+
+Modern
+
+
+Trustworthy
+
+
+Results-driven
+
+
+Neutral Spanish-friendly positioning (but the website content must be in English)
+
+
+
+VISUAL STYLE
+Clean, minimalist design
+
+
+Generous white space
+
+
+Modern sans-serif typography
+
+
+Neutral color palette (black, white, grays, subtle accents)
+
+
+B2B / startup aesthetic
+
+
+Serious and professional studio feel
+
+
+No emojis
+
+
+No cartoon or character references
+
+
+
+PAGE STRUCTURE
+HERO SECTION
+Headline:
+ “Video editing that turns attention into results”
+Subheadline:
+ “Clean, retention-focused editing for brands, creators, and growth teams.”
+Primary CTA:
+ “Book a call” or “Contact us”
+
+SECTION 1 — YouTube Automation Editing
+Explain that Speeditors helps YouTube channels grow using scalable editing systems.
+Emphasize pacing, clarity, retention, and consistency.
+Bullet points:
+Long-form and short-form YouTube editing
+
+
+Retention-focused pacing
+
+
+Scalable production templates
+
+
+Consistent visual style
+
+
+Closing line:
+ “Built for creators who want to scale without burnout.”
+Secondary CTA:
+ “Request a proposal”
+
+SECTION 2 — B2B Video Editing for Companies
+Target brands, startups, and agencies.
+Emphasize reliability, clear messaging, and professional workflows.
+Bullet points:
+Corporate and explainer videos
+
+
+Social media content
+
+
+Internal videos and presentations
+
+
+Agency-friendly workflows
+
+
+Closing line:
+ “Reliable editing that fits real business processes.”
+CTA:
+ “Schedule a call”
+
+SECTION 3 — AI-Powered Ad Editing
+Explain that Speeditors edits performance-driven ads by combining human storytelling with AI-supported workflows.
+Emphasize testing speed, iteration, and results.
+Bullet points:
+Short-form ads (Meta, TikTok, YouTube)
+
+
+Multiple hook and message variations
+
+
+Fast turnaround for testing
+
+
+Performance-first structure
+
+
+Closing line:
+ “Built for teams that care about results, not just aesthetics.”
+CTA:
+ “Let’s talk performance”
+
+SECTION 4 — PRICING / PACKAGES
+Include a clear and professional pricing section designed to qualify leads, not attract bargain seekers.
+Display three service plans:
+Starter
+Starting at $750 USD / month
+ Ideal for creators or small businesses starting consistent video production.
+ Includes up to 4 videos per month, clean editing, retention-focused pacing, and 1 revision round.
+Growth
+Starting at $1,800 USD / month
+ Ideal for companies, startups, or agencies needing recurring content.
+ Includes 10–12 pieces per month, brand-focused storytelling, professional workflows, and up to 2 revision rounds.
+Scale
+Starting at $3,000 USD / month
+ Ideal for marketing and performance teams running ads.
+ Includes short-form ads within an agreed volume, multiple hook variations, AI-supported iteration, and priority delivery.
+Add a note below the plans:
+ “Pricing may vary based on volume, complexity, and specific needs. All plans can be customized.”
+Each plan should include a CTA such as:
+ “Request a proposal” or “Book a call”
+
+FINAL CTA SECTION
+Simple and direct message:
+ “Looking for clean, retention-focused video editing?”
+Large button CTA:
+ “Let’s talk” or “Book a call”
+
+FUNCTIONAL REQUIREMENTS
+Fully responsive (desktop and mobile)
+
+
+Smooth scrolling
+
+
+Simple navigation
+
+
+Clear, repeated CTAs
+
+
+Optimized for paid traffic from the United States
+
+
+
+MUST NOT INCLUDE
+Informal language
+
+
+Emojis
+
+
+Slang or regional expressions
+
+
+Unnecessary long text
+
+
+References to Twitter, CatCuts, or any character branding
+
+
+The final result should feel like a serious, trustworthy, results-driven video editing studio, ready to convert Spanish-speaking businesses in the U.S. into qualified leads.
+
